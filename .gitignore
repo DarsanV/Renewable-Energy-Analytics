@@ -1,0 +1,46 @@
+# Environment & Secrets
+.env
+.venv/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Data files
+data/raw/*.csv
+data/processed/*
+data/staging/*
+data/archive/*
+!data/**/.gitkeep
+
+# Logs
+logs/*.log
+*.log
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Credentials
+*.pem
+*.key
+credentials.json.env 
